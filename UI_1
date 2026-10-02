@@ -1,0 +1,30 @@
+# Unreal Engine Blueprint — Mostrar una UI al iniciar el juego
+
+Este Blueprint crea y muestra el Widget `WBP HUD` automáticamente cuando comienza la partida.
+
+## Blueprint completo
+
+```text
+┌─────────────────────┐
+│  Event BeginPlay    │
+└──────────┬──────────┘
+           │
+           │ Execution
+           ▼
+┌─────────────────────────────┐
+│ Create WBP HUD Widget       │
+│                             │
+│ Class: WBP HUD              │
+│                             │
+│ Owning Player               │
+│                             │
+│ Return Value ●──────────────┼───────┐
+└─────────────┬───────────────┘       │
+              │                       │
+              │ Execution             │ Reference
+              ▼                       ▼
+       ┌─────────────────────────────────┐
+       │       Add to Viewport           │
+       │                                 │
+       │ Target: WBP HUD                 │
+       └─────────────────────────────────┘

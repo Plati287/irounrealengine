@@ -1,0 +1,9 @@
+1. Abre el material del cristal.
+2. En Details → Blend Mode, selecciona TranslucentGreyTransmittance.
+3. Crea tres nodos Constant manteniendo pulsada la tecla 1 y haciendo clic.
+4. Conecta los valores:
+- Opacity: 0.15
+- Roughness: 0.1
+- Metallic: 0
+5. Pulsa Apply → Save.
+6. Aplica el material al cristal de la ventana.

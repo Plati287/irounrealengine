@@ -1,0 +1,6 @@
+En el Content Browser, ve a la carpeta StaticMeshes.
+Haz clic en una malla y pulsa Ctrl + A.
+Clic derecho → Asset Actions → Edit Selection in Property Matrix.
+Selecciona todas las filas (Ctrl + A) y ve a la pestaña Details.
+Busca complexity y elige Use Complex Collision As Simple.
+Save All.
